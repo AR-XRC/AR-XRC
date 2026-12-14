@@ -11,29 +11,23 @@
 
 <img src="assets/readme/rule-v2.svg" width="100%" alt="" />
 
-## Projects
+<img src="assets/readme/sec-projects.svg" alt="Projects" />
 
-### [xv1rn](https://xv1rn.vercel.app)
-
-![01 live](https://img.shields.io/badge/live-eab76b?style=flat-square&label=01&labelColor=1a1108)
+<p><a href="https://xv1rn.vercel.app"><img src="assets/readme/title-xv1rn.svg" alt="xv1rn" /></a></p>
 
 My home on the web: dark glass, one soft column, and a song that plays when you ask.
 
-### [Telegram Button Styler](https://xv1rn.vercel.app/tgstyle)
-
-![02 live](https://img.shields.io/badge/live-b9cf8a?style=flat-square&label=02&labelColor=1a1108)
+<p><a href="https://xv1rn.vercel.app/tgstyle"><img src="assets/readme/title-tgstyle.svg" alt="Telegram Button Styler" /></a></p>
 
 Colors the InlineKeyboardButton entries in your bot file, with a live Telegram preview.
 
-### [AI Chat](https://xv1rn.vercel.app/ai)
-
-![03 live](https://img.shields.io/badge/live-ffdca6?style=flat-square&label=03&labelColor=1a1108)
+<p><a href="https://xv1rn.vercel.app/ai"><img src="assets/readme/title-ai.svg" alt="AI Chat" /></a></p>
 
 A chat page that talks to an AI model and draws images when you ask.
 
 <img src="assets/readme/rule-v2.svg" width="100%" alt="" />
 
-## Stack
+<img src="assets/readme/sec-stack.svg" alt="Stack" />
 
 <p>
   <img src="https://img.shields.io/badge/Python-1a1108?style=for-the-badge&logo=python&logoColor=eab76b" alt="Python" />
@@ -45,7 +39,7 @@ A chat page that talks to an AI model and draws images when you ask.
 
 <img src="assets/readme/rule-v2.svg" width="100%" alt="" />
 
-## Focus
+<img src="assets/readme/sec-focus.svg" alt="Focus" />
 
 - Studying **Computer Science and Technology** at Rangpur Polytechnic Institute, Rangpur, Bangladesh.
 - Building advanced **Telegram bots** and APIs.
