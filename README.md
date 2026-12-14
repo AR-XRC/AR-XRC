@@ -15,19 +15,19 @@
 
 ### [xv1rn](https://xv1rn.vercel.app)
 
-![project 01](https://img.shields.io/badge/01-eab76b?style=flat-square&label=project&labelColor=1a1108)
+![01 live](https://img.shields.io/badge/live-eab76b?style=flat-square&label=01&labelColor=1a1108)
 
 My home on the web: dark glass, one soft column, and a song that plays when you ask.
 
 ### [Telegram Button Styler](https://xv1rn.vercel.app/tgstyle)
 
-![project 02](https://img.shields.io/badge/02-b9cf8a?style=flat-square&label=project&labelColor=1a1108)
+![02 live](https://img.shields.io/badge/live-b9cf8a?style=flat-square&label=02&labelColor=1a1108)
 
 Colors the InlineKeyboardButton entries in your bot file, with a live Telegram preview.
 
 ### [AI Chat](https://xv1rn.vercel.app/ai)
 
-![project 03](https://img.shields.io/badge/03-ffdca6?style=flat-square&label=project&labelColor=1a1108)
+![03 live](https://img.shields.io/badge/live-ffdca6?style=flat-square&label=03&labelColor=1a1108)
 
 A chat page that talks to an AI model and draws images when you ask.
 
