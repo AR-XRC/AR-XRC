@@ -9,7 +9,7 @@
 
 <p align="center">السودان &nbsp;·&nbsp; small tools I build and keep online</p>
 
-<img src="assets/readme/rule.svg" width="100%" alt="" />
+<img src="assets/readme/rule-v2.svg" width="100%" alt="" />
 
 ## Projects
 
@@ -31,7 +31,7 @@ Colors the InlineKeyboardButton entries in your bot file, with a live Telegram p
 
 A chat page that talks to an AI model and draws images when you ask.
 
-<img src="assets/readme/rule.svg" width="100%" alt="" />
+<img src="assets/readme/rule-v2.svg" width="100%" alt="" />
 
 ## Stack
 
@@ -43,7 +43,7 @@ A chat page that talks to an AI model and draws images when you ask.
   <img src="https://img.shields.io/badge/Render-1a1108?style=for-the-badge&logo=render&logoColor=eab76b" alt="Render" />
 </p>
 
-<img src="assets/readme/rule.svg" width="100%" alt="" />
+<img src="assets/readme/rule-v2.svg" width="100%" alt="" />
 
 ## Focus
 
@@ -51,6 +51,6 @@ A chat page that talks to an AI model and draws images when you ask.
 - Building advanced **Telegram bots** and APIs.
 - Learning **machine learning** and AI.
 
-<img src="assets/readme/rule.svg" width="100%" alt="" />
+<img src="assets/readme/rule-v2.svg" width="100%" alt="" />
 
 <p align="center"><a href="https://xv1rn.vercel.app"><img src="https://img.shields.io/badge/xv1rn.vercel.app-eab76b?style=flat-square&label=site&labelColor=1a1108" alt="xv1rn.vercel.app" /></a></p>
