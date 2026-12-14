@@ -1,45 +1,44 @@
 <div align="center">
-  <img src="assets/readme/hero.svg" alt="Abdullah, developer in Sudan" width="100%" />
+  <img src="assets/readme/hero.svg" width="100%" alt="Abdullah, developer in Sudan" />
 </div>
 
 <p align="center">
-  <a href="https://xv1rn.vercel.app"><img src="assets/readme/btn-site.svg" alt="xv1rn.vercel.app" height="44" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/AR-XRC"><img src="assets/readme/btn-github.svg" alt="github.com/AR-XRC" height="44" /></a>
+  <a href="https://xv1rn.vercel.app"><img src="assets/readme/btn-site.svg" height="44" alt="xv1rn.vercel.app" /></a>
+  <a href="https://github.com/AR-XRC"><img src="assets/readme/btn-github.svg" height="44" alt="github.com/AR-XRC" /></a>
 </p>
 
-<p align="center"><sub>السودان &nbsp;·&nbsp; small tools I build and keep online</sub></p>
+<p align="center">السودان &nbsp;·&nbsp; small tools I build and keep online</p>
 
-<img src="assets/readme/rule.svg" width="100%" alt="" />
+---
 
-<img src="assets/readme/sec-projects.svg" width="100%" alt="Projects" />
+## Projects
 
-<div align="center">
-  <a href="https://xv1rn.vercel.app"><img src="assets/readme/card-xv1rn.svg" width="100%" alt="xv1rn, my home on the web" /></a>
-  <br /><br />
-  <a href="https://xv1rn.vercel.app/tgstyle"><img src="assets/readme/card-tgstyle.svg" width="100%" alt="Telegram Button Styler" /></a>
-  <br /><br />
-  <a href="https://xv1rn.vercel.app/ai"><img src="assets/readme/card-ai.svg" width="100%" alt="AI Chat" /></a>
-</div>
+### [xv1rn](https://xv1rn.vercel.app)
 
-<br />
+My home on the web: dark glass, one soft column, and a song that plays when you ask.
 
-<img src="assets/readme/sec-stack.svg" width="100%" alt="Stack" />
+### [Telegram Button Styler](https://xv1rn.vercel.app/tgstyle)
 
-<img src="assets/readme/stack.svg" width="100%" alt="Python, PostgreSQL, Vercel, Railway, Render" />
+Colors the InlineKeyboardButton entries in your bot file, with a live Telegram preview.
 
-<br />
+### [AI Chat](https://xv1rn.vercel.app/ai)
 
-<img src="assets/readme/sec-focus.svg" width="100%" alt="Focus" />
+A chat page that talks to an AI model and draws images when you ask.
 
-<ul>
-  <li>Studying <b>Computer Science and Technology</b> at Rangpur Polytechnic Institute, Rangpur, Bangladesh.</li>
-  <li>Building advanced <b>Telegram bots</b> and APIs.</li>
-  <li>Learning <b>machine learning</b> and AI.</li>
-</ul>
+---
 
-<img src="assets/readme/rule.svg" width="100%" alt="" />
+## Stack
 
-<p align="center"><sub><a href="https://xv1rn.vercel.app">xv1rn.vercel.app</a></sub></p>
+Python · PostgreSQL · Vercel · Railway · Render
 
+---
 
+## Focus
+
+- Studying **Computer Science and Technology** at Rangpur Polytechnic Institute, Rangpur, Bangladesh.
+- Building advanced **Telegram bots** and APIs.
+- Learning **machine learning** and AI.
+
+---
+
+<p align="center"><a href="https://xv1rn.vercel.app">xv1rn.vercel.app</a></p>
