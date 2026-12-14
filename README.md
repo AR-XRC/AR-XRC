@@ -1,71 +1,45 @@
-<!-- Profile Header -->
-<h1 align="center">🚀 Hi, I'm Abdullah</h1>
-<h3 align="center">💻 Beginner Programming | 🤖 AI Enthusiast | 🐍 Python Lover |I am From Sudan</h3>
-
-<!-- Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Abdullah&fontSize=60&fontAlign=50&fontAlignY=35&animation=fadeIn" />
+  <img src="assets/readme/hero.svg" alt="Abdullah, developer in Sudan" width="100%" />
 </div>
 
-<!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=600&height=50&lines=I+am+not+professional;But+I+learn+first+and+then+I+build;Full+Stack+Developer;Python+Enthusiast;Telegram+Bot+Developer;Open+Source+Contributor;Always+Learning+New+Tech" alt="Typing SVG" />
+  <a href="https://xv1rn.vercel.app"><img src="assets/readme/btn-site.svg" alt="xv1rn.vercel.app" height="44" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/AR-XRC"><img src="assets/readme/btn-github.svg" alt="github.com/AR-XRC" height="44" /></a>
 </p>
 
-<!-- Social Badges -->
-<div align="center">
-  
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/J3V_C)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AR-XRC)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](#)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](#)
+<p align="center"><sub>السودان &nbsp;·&nbsp; small tools I build and keep online</sub></p>
 
-</div>
+<img src="assets/readme/rule.svg" width="100%" alt="" />
 
-<br>
-
-## 📊 GitHub Analytics
+<img src="assets/readme/sec-projects.svg" width="100%" alt="Projects" />
 
 <div align="center">
-  
-<!-- Stats Grid -->
-![](https://github-readme-stats.vercel.app/api?username=AR-XRC&theme=radical&hide_border=true&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=AR-XRC&theme=radical&hide_border=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AR-XRC&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
-<!-- Trophy -->
-![](https://github-profile-trophy.vercel.app/?username=itz-paglu&theme=radical&no-frame=true&no-bg=false&margin-w=4)
-
-<!-- Activity Graph -->
-[![Bisu's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Abdullah&theme=react-dark&hide_border=true&area=true)](https://github.com/AR-XRC)
-
+  <a href="https://xv1rn.vercel.app"><img src="assets/readme/card-xv1rn.svg" width="100%" alt="xv1rn, my home on the web" /></a>
+  <br /><br />
+  <a href="https://xv1rn.vercel.app/tgstyle"><img src="assets/readme/card-tgstyle.svg" width="100%" alt="Telegram Button Styler" /></a>
+  <br /><br />
+  <a href="https://xv1rn.vercel.app/ai"><img src="assets/readme/card-ai.svg" width="100%" alt="AI Chat" /></a>
 </div>
 
-## 🛠️ Tech Stack
+<br />
 
-### 💻 Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<img src="assets/readme/sec-stack.svg" width="100%" alt="Stack" />
 
-### 🗄️ Databases & Hosting
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4EA94B?style=for-the-badge&logo=PostgreSQL&logoColor=white)
-![RailWay](https://img.shields.io/badge/RailWay-4EA94B?style=for-the-badge&logo=RailWay&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white) 
+<img src="assets/readme/stack.svg" width="100%" alt="Python, PostgreSQL, Vercel, Railway, Render" />
 
-## 📈 GitHub Metrics
+<br />
 
-<div align="center">
+<img src="assets/readme/sec-focus.svg" width="100%" alt="Focus" />
 
-<!-- Metrics -->
-<img width="90%" src="https://github.com/itz-paglu/itz-paglu/blob/main/itz-paglu-assets/metrics.svg" />
+<ul>
+  <li>Studying <b>Computer Science and Technology</b> at Rangpur Polytechnic Institute, Rangpur, Bangladesh.</li>
+  <li>Building advanced <b>Telegram bots</b> and APIs.</li>
+  <li>Learning <b>machine learning</b> and AI.</li>
+</ul>
 
-<!-- Snake Animation -->
-![Snake animation](https://github.com/itz-paglu/itz-paglu/blob/main/itz-paglu-assets/github-contribution-grid-snake.svg)
+<img src="assets/readme/rule.svg" width="100%" alt="" />
 
-</div>
+<p align="center"><sub><a href="https://xv1rn.vercel.app">xv1rn.vercel.app</a></sub></p>
 
-## 🎯 Current Focus
-- 📚 I am Studies Computer Science And Technology at Rngpur Polytechnic Institute Rangpur, Bangladesh
-- 🔭 I'm currently working on **Advanced Telegram Bots And APIs**
-- 🌱 I'm learning **Machine Learning & AI**
+

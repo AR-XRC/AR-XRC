@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="196" viewBox="0 0 1200 196" role="img" aria-label="Telegram Button Styler">
+  <defs>
+    <radialGradient id="g" cx="88%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#eab76b" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#eab76b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="195" rx="22" fill="#1a1108" stroke="rgba(255,240,214,0.10)"/>
+  <rect x="0.5" y="0.5" width="1199" height="195" rx="22" fill="url(#g)"/>
+  <text x="56" y="62" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="4" fill="#eab76b" fill-opacity="0.85">02 · PROJECT</text>
+  <text x="56" y="116" font-family="Figtree, 'Cairo', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#fff6e6">Telegram Button Styler</text>
+  <text x="56" y="156" font-family="Figtree, 'Cairo', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="21" fill="rgba(255,240,214,0.78)">Colors the InlineKeyboardButton entries in your bot file, with a live Telegram preview.</text>
+  <text x="1128" y="112" text-anchor="middle" font-family="Figtree, 'Cairo', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="40" fill="#eab76b">&#8594;</text>
+</svg>
